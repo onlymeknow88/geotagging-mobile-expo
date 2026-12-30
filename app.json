@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14532D",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.a2n.geotaggingmobile",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.a2n.geotaggingmobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "GeoTagging Mobile memakai kamera untuk foto tanaman geo-tag dan scan QR label tanaman.",
+        "NSLocationWhenInUseUsageDescription": "GeoTagging Mobile memakai lokasi untuk koordinat GPS dan arah kompas pada foto tanaman."
+      },
+      "supportsTablet": false
+    },
+    "name": "GeoTagging Mobile",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GeoTagging Mobile memakai kamera untuk foto tanaman geo-tag dan scan QR label tanaman.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "GeoTagging Mobile memakai lokasi untuk koordinat GPS dan arah kompas pada foto tanaman."
+        }
+      ],
+      "expo-sqlite",
+      "expo-sharing"
+    ],
+    "scheme": "geotagging",
+    "slug": "geotagging-mobile",
+    "splash": {
+      "backgroundColor": "#092916",
+      "image": "./assets/icon.png",
+      "resizeMode": "contain"
+    },
+    "userInterfaceStyle": "light",
+    "version": "1.0.4"
+  }
+}

@@ -1,0 +1,33 @@
+/** Palet warna: forest green + teal di atas slate. */
+export const colors = {
+  forest50: '#ECFDF5',
+  forest100: '#D1FAE5',
+  forest600: '#166534',
+  forest700: '#14532D',
+  forest800: '#0F3D22',
+  forest900: '#092916',
+  tealBrand: '#0F766E',
+  emerald400: '#34D399',
+  emerald500: '#10B981',
+  slate50: '#F8FAFC',
+  slate100: '#F1F5F9',
+  slate200: '#E2E8F0',
+  slate300: '#CBD5E1',
+  slate400: '#94A3B8',
+  slate500: '#64748B',
+  slate600: '#475569',
+  slate700: '#334155',
+  slate800: '#1E293B',
+  slate900: '#0F172A',
+  slate950: '#020617',
+  amber500: '#F59E0B',
+  amber100: '#FEF3C7',
+  amber800: '#92400E',
+  red500: '#EF4444',
+  red600: '#DC2626',
+  red50: '#FEF2F2',
+  white: '#FFFFFF',
+  black: '#000000',
+} as const;
+
+export const radius = { sm: 10, md: 14, lg: 18, xl: 24 } as const;
